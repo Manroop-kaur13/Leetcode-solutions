@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0014-longest-common-prefix](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0027-remove-element) |
 | [0078-subsets](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0078-subsets) |
+| [0088-merge-sorted-array](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0136-single-number](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0136-single-number) |
 | [0204-count-primes](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0204-count-primes) |
 | [0496-next-greater-element-i](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0496-next-greater-element-i) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0027-remove-element](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0027-remove-element) |
+| [0088-merge-sorted-array](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0141-linked-list-cycle](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0142-linked-list-cycle-ii) |
 | [0148-sort-list](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0148-sort-list) |
@@ -127,6 +129,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/Manroop-kaur13/Leetcode-solutions/tree/master/0148-sort-list) |
 ## Merge Sort
 |  |
